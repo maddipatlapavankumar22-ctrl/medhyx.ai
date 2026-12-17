@@ -1,0 +1,11 @@
+{
+  "name": "Remix MEDHYX AI",
+  "description": "AI-Powered Knowledge Retention and Personalized Learning Prediction platform with a cinematic 3D monochrome universe experience.",
+  "requestFramePermissions": [
+    "microphone",
+    "camera"
+  ],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
